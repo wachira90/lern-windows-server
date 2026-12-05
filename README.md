@@ -14,3 +14,10 @@ w32tm.exe /config /manualpeerlist:"time1.nimt.or.th,0x8 time2.nimt.or.th,0x8" /s
 Restart-Service -Name W32Time
 w32tm.exe /resync
 ```
+
+## CHECK
+
+```powershell
+w32tm.exe /query /peers
+w32tm.exe /query /status
+```
